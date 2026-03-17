@@ -27,8 +27,3 @@ Melanoma is a serious form of skin cancer, and early detection is important. Thi
 - Pandas
 - Matplotlib
 
-## File Structure
-
-```text
-Melanoma_Detection_Assignment/
-└── Melanoma_Detection_Assignment.ipynb
